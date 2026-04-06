@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.DS_Store
+.env
+.env.*
+AGENTS.md
+config.yaml
+*.local.yaml

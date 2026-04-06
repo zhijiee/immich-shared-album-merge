@@ -1,0 +1,25 @@
+server_url: "https://immich.example.com/api"
+
+users:
+  - name: "Main User"
+    email: "main@example.com"
+    api_key: "replace-with-api-key"
+
+  - name: "Second User"
+    email: "second@example.com"
+    api_key: "replace-with-api-key"
+
+  - name: "Third User"
+    email: "third@example.com"
+    api_key: "replace-with-api-key"
+
+matching:
+  album_name_match_policy: "exact"
+
+merge:
+  canonical_album_policy: "config_order"
+  old_album_prefix: "__old_zkqvtx__-"
+
+safety:
+  dry_run: true
+  continue_on_error: false
